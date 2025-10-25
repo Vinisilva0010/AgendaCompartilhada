@@ -1,0 +1,5 @@
+{
+  "name": "Zanvexis Agenda Compartilhada",
+  "description": "A collaborative web application for teams to create, manage, and share task lists. Tasks are stored locally with the ability to export and share via file or a shareable link for seamless collaboration.",
+  "requestFramePermissions": []
+}
